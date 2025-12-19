@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Cooking My Style</title>
+  <link rel="stylesheet" href="../CSS/index.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</head>
+<body>
+
+<header class="navbar">
+  <!-- Logo -->
+  <div class="logo">
+    <img src="../Cooking website images/logo.png" alt="Logo">
+  </div>
+
+  <!-- Menu -->
+  <nav class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="course.html">Courses</a>
+    <a href="blog.html">Blogs</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <!-- Right Icons -->
+  <div class="nav-actions">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <i class="fa-solid fa-user"></i>
+    <button class="signin-btn"><a href="signin.html"> Sign In</a></button>
+    <i class="fa-solid fa-bars menu-icon" onclick="toggleMenu()"></i>
+  </div>
+</header>
+
+ <!-- Hero Image -->
+    <section class="herodetails">
+        <img src="../Cooking website images/b6c482db78ce90e5d558a265575f7cfb32240bd6.jpg" alt="Indian Food">
+    </section>
+
+    <!-- Title Section -->
+    <section class="title-section">
+        <h2>Indian Cooking Course Duration</h2>
+    </section>
+
+    <!-- Content Card -->
+    <section class="content">
+        <div class="card">
+            <h3>Week 1: Introduction to Indian Cooking</h3>
+            <ul>
+                <li>Understanding regional cuisines of India</li>
+                <li>Essential spices & pantry setup</li>
+                <li>Kitchen tools for Indian cooking</li>
+                <li>Assignment:Prepare Jeera Rice & Basic Dal</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Content Card -->
+    <section class="content">
+        <div class="card">
+            <h3>Week 2: Indian Spice Mastery</h3>
+            <ul>
+                <li>Spice families: seeds, powders, whole vs roasted</li>
+                <li>Making spice blends: Garam Masala, Chaat Masala</li>
+                <li>Tempering (Tadka) techniques</li>
+                <li>Assignment: Prepare 2 spice blends & use them in a simple curry</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Content Card -->
+    <section class="content">
+        <div class="card">
+            <h3>Week 3: Indian Breads & Rice</h3>
+            <ul>
+                <li>Roti, Paratha, Poori, Naan basics</li>
+                <li>Rice dishes: Pulao, Lemon Rice, Tamarind Rice</li>
+                <li>Assignment: Cook Paratha + Raita</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Content Card -->
+    <section class="content">
+        <div class="card">
+            <h3>Week 4: Lentils & Curries</h3>
+            <ul>
+                <li>Dal Tadka, Dal Fry, Sambhar</li>
+                <li>North vs South Indian gravies</li>
+                <li>Assignment: Cook a Dal Curry + Chutney</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Content Card -->
+    <section class="content">
+        <div class="card">
+            <h3>Week 5: North Indian Cuisine</h3>
+            <ul>
+                <li>Paneer Butter Masala, Rajma, Chole Bhature</li>
+                <li>Non-Veg: Butter Chicken / Rogan Josh</li>
+                <li>Street food:Golgappa (Pani Puri), Aloo Tikki</li>
+                <li>Assignment: Cook Paneer Butter Masala</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Content Card -->
+    <section class="content">
+        <div class="card">
+            <h3>Week 6: South Indian Cuisine</h3>
+            <ul>
+                <li>Breakfast: Dosa, Idli, Vada, Upma</li>
+                <li>Main dishes: Chettinad chicken, Malabar Fish Curry</li>
+                <li>Rice: Bisi Bele Bath, Curd Rice</li>
+                <li>Assignment: Cook Masala Dosa + Cocount Chutney</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Content Card -->
+    <section class="content">
+        <div class="card">
+            <h3>Week 7: East Indian Cuisine</h3>
+            <ul>
+                <li>Bengali: Shorshe Illish, Aloo Posto, Rasgulla</li>
+                <li>Odisha: Dalma, Pakhala Bhaat</li>
+                <li>Street food: Puchka, Egg Roll</li>
+                <li>Assignment: Cook Rasagulla or Sandesh</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Content Card -->
+    <section class="content">
+        <div class="card">
+            <h3>Week 8: West Indian Cuisine</h3>
+            <ul>
+                <li>Gujarat: Dhokla, Thepla, Undhiyu</li>
+                <li>Rajasthan: Dal Baati Churma, Gatte Ki Sabzi</li>
+                <li>Maharashtra: Misal Pav, Puran Poli</li>
+                <li>Goa: Vindaloo, Bebinca</li>
+                <li>Assignment: Cook Dhokla</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Content Card -->
+    <section class="content">
+        <div class="card">
+            <h3>Week 9: Snacks & Street Food Special</h3>
+            <ul>
+                <li>Samosa, Pakora, Pav Bhaji, Bhel Puri</li>
+                <li>Assignment: Make Samosa + Chuteny</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Content Card -->
+    <section class="content">
+        <div class="card">
+            <h3>Week 10: Indian Desserts</h3>
+            <ul>
+                <li>Gulab Jamun, Kheer, Jalebi, Malpua, Modak</li>
+                <li>Festival sweet: Gujiya, Ladoo</li>
+                <li>Assignment: Make Gulab Jamun</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Content Card -->
+    <section class="content">
+        <div class="card">
+            <h3>Week 11: Beverages & Festive Foods</h3>
+            <ul>
+                <li>Masala Chai, Filter Coffee, Lassi, Jaljeera</li>
+                <li>Festive thali (Diwali, Eid, Onam, Pongal)</li>
+                <li>Assignment: Cook Onam-Style Mini Thali</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Content Card -->
+    <section class="content">
+        <div class="card">
+            <h3>Week 12: Advanced & Fusion Indian Cooking</h3>
+            <ul>
+                <li>Plating Indian food for fine dining</li>
+                <li>Fusion; Butter Chicken Pasta, Paneer Tacos</li>
+                <li>Final Project: Prepare a Full Regional Thali of Choice (North/South/Bengali)</li>
+            </ul>
+        </div>
+    </section>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Logo -->
+    <div class="logo">
+      <img src="../Cooking website images/logo.png" alt="My Cooking My Style">
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-column">
+      <h3>Quick Links</h3>
+      <ul>
+        <li>Home</li>
+        <li>About Us</li>
+        <li>Explore Classes</li>
+        <li>Pricing</li>
+        <li>Testimonials</li>
+        <li>Contact</li>
+      </ul>
+    </div>
+
+    <!-- Support -->
+    <div class="footer-column">
+      <h3>Support</h3>
+      <ul>
+        <li>FAQs</li>
+        <li>Help Center</li>
+        <li>Terms & Conditions</li>
+        <li>Privacy Policy</li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-column">
+      <h3>Get in Touch</h3>
+      <p>Chennai, Guindy</p>
+      <p>91+3894827403</p>
+      <p>Nazer003@gmail.com</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <span>Terms & Service</span>
+    <span>Privacy & Policy</span>
+  </div>
+</footer>
+
+<script>
+  function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("show");
+  }
+</script>
+
+</body>
+</html>

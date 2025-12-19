@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Cooking My Style</title>
+  <link rel="stylesheet" href="../CSS/index.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</head>
+<body>
+
+<header class="navbar">
+  <!-- Logo -->
+  <div class="logo">
+    <img src="../Cooking website images/logo.png" alt="Logo">
+  </div>
+
+  <!-- Menu -->
+  <nav class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="course.html">Courses</a>
+    <a href="blog.html">Blogs</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <!-- Right Icons -->
+  <div class="nav-actions">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <i class="fa-solid fa-user"></i>
+    <button class="signin-btn"><a href="signin.html"> Sign In</a></button>
+    <i class="fa-solid fa-bars menu-icon" onclick="toggleMenu()"></i>
+  </div>
+</header>
+
+<section>
+    <div class="container2">
+
+  <!-- Header -->
+  <div class="header">
+    <div>
+      <h1>Select Monthly Plan</h1>
+      <p class="sub">1 Premium Account</p>
+    </div>
+    <div class="price">
+      <h2>₹1,499 / $19</h2>
+      <p>For 3 months</p>
+    </div>
+  </div>
+
+  <!-- Timeline -->
+  <div class="timeline">
+
+    <div class="item">
+      <span class="dot"></span>
+      <p>Today 3 months for ₹1,499</p>
+    </div>
+
+    <div class="item">
+      <span class="dot"></span>
+      <p>Starting Sep 23, 2025: ₹1,499/months</p>
+    </div>
+
+    <div class="item">
+      <span class="dot"></span>
+      <p>End of the day plan, Dec 23, 2025: ₹1,499/months</p>
+    </div>
+
+  </div>
+
+  <!-- Payment Method -->
+  <p class="payment">
+    Selected <span>Google Pay</span>
+  </p>
+
+  <!-- Button -->
+  <button class="pay-btn"><a href="success.html">google pay 1499</a></button>
+
+</div>
+
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Logo -->
+    <div class="logo">
+      <img src="../Cooking website images/logo.png" alt="My Cooking My Style">
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-column">
+      <h3>Quick Links</h3>
+      <ul>
+        <li>Home</li>
+        <li>About Us</li>
+        <li>Explore Classes</li>
+        <li>Pricing</li>
+        <li>Testimonials</li>
+        <li>Contact</li>
+      </ul>
+    </div>
+
+    <!-- Support -->
+    <div class="footer-column">
+      <h3>Support</h3>
+      <ul>
+        <li>FAQs</li>
+        <li>Help Center</li>
+        <li>Terms & Conditions</li>
+        <li>Privacy Policy</li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-column">
+      <h3>Get in Touch</h3>
+      <p>Chennai, Guindy</p>
+      <p>91+3894827403</p>
+      <p>Nazer003@gmail.com</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <span>Terms & Service</span>
+    <span>Privacy & Policy</span>
+  </div>
+</footer>
+
+<script>
+  function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("show");
+  }
+</script>
+
+</body>
+</html>

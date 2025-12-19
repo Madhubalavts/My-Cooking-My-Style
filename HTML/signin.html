@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Cooking My Style</title>
+  <link rel="stylesheet" href="../CSS/index.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</head>
+<body>
+
+<header class="navbar">
+  <!-- Logo -->
+  <div class="logo">
+    <img src="../Cooking website images/logo.png" alt="Logo">
+  </div>
+
+  <!-- Menu -->
+  <nav class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="course.html">Courses</a>
+    <a href="blog.html">Blogs</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <!-- Right Icons -->
+  <div class="nav-actions">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <i class="fa-solid fa-user"></i>
+    <button class="signin-btn"><a href="signin.html"> Sign In</a></button>
+    <i class="fa-solid fa-bars menu-icon" onclick="toggleMenu()"></i>
+  </div>
+</header>
+
+<div class="signin">
+<div class="login-container">
+
+  <!-- Left Image -->
+  <div class="login-image">
+    <img src="../Cooking website images/Gourmet Dinner Recipes _ Fine Dining Recipes & Easy Gourmet Meals.png" alt="Chef">
+  </div>
+
+  <!-- Right Form -->
+  <div class="login-form">
+    <h2>Sign In</h2>
+
+    <input type="text" placeholder="Name">
+    <input type="text" placeholder="Mobile">
+    <input type="email" placeholder="E-mail">
+    <input type="password" placeholder="Password">
+
+    <button><a href="login.html"> Sign In</a></button>
+  </div>
+</div>
+</div>
+
+<script>
+  function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("show");
+  }
+</script>
+
+</body>
+</html>

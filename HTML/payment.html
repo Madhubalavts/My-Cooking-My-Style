@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Cooking My Style</title>
+  <link rel="stylesheet" href="../CSS/index.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</head>
+<body>
+
+<header class="navbar">
+  <!-- Logo -->
+  <div class="logo">
+    <img src="../Cooking website images/logo.png" alt="Logo">
+  </div>
+
+  <!-- Menu -->
+  <nav class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="course.html">Courses</a>
+    <a href="blog.html">Blogs</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <!-- Right Icons -->
+  <div class="nav-actions">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <i class="fa-solid fa-user"></i>
+    <button class="signin-btn"><a href="signin.html"> Sign In</a></button>
+    <i class="fa-solid fa-bars menu-icon" onclick="toggleMenu()"></i>
+  </div>
+</header>
+
+<section class="payment-section">
+
+    <h4 class="badge">✔ Premium</h4>
+    <h1>Choose Your Plans</h1>
+
+    <!-- Plan Card -->
+    <div class="plan-card">
+        <div class="plan-row">
+            <span>3 Months Plan_</span>
+            <span>₹1,499 / $19</span>
+        </div>
+        <div class="plan-row">
+            <span>6 Months Plan_</span>
+            <span>₹3,999 / $49</span>
+        </div>
+        <div class="plan-row">
+            <span>12 Months Plan</span>
+            <span>₹12,999 / $149</span>
+        </div>
+    </div>
+
+    <!-- Selected Plan -->
+    <div class="selected-plan">
+        <div>
+            <h3>Select Monthly Plan</h3>
+            <p>1 Premium Account</p>
+        </div>
+        <div class="price">
+            <h3>₹1,499 / $19</h3>
+            <p>For 3 months</p>
+        </div>
+    </div>
+
+    <!-- Timeline -->
+    <div class="timeline">
+        <div class="timeline-item">
+            <span class="dot"></span>
+            <p>Today 3 months for ₹1,499</p>
+        </div>
+        <div class="timeline-item">
+            <span class="dot"></span>
+            <p>Starting Sep 23, 2025: ₹1,499/month</p>
+        </div>
+        <div class="timeline-item">
+            <span class="dot"></span>
+            <p>End of the day plan, Dec 23, 2025: ₹1,499/month</p>
+        </div>
+    </div>
+
+</section>
+
+<section class="pay-container">
+
+  <h2 class="title">Choose How To Pay</h2>
+
+  <div class="pay-card">
+
+    <label class="pay-option">
+      <div class="pay-left">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/f/f2/Google_Pay_Logo.svg" alt="Google Pay">
+        <span>Google Pay</span>
+      </div>
+      <input type="radio" name="payment" checked>
+    </label>
+
+    <label class="pay-option">
+      <div class="pay-left">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/09/PhonePe_Logo.svg" alt="PhonePe">
+        <span>PhonePe</span>
+      </div>
+      <input type="radio" name="payment">
+    </label>
+
+    <label class="pay-option">
+      <div class="pay-left">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e1/UPI-Logo-vector.svg" alt="UPI">
+        <span>UPI</span>
+      </div>
+      <input type="radio" name="payment">
+    </label>
+
+    <label class="pay-option">
+      <div class="pay-left">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Visa_Inc._logo.svg" alt="VISA">
+        <span>VISA</span>
+      </div>
+      <input type="radio" name="payment">
+    </label>
+
+  </div>
+
+  <button class="pay-btn"><a href="plan.html">Continue To pay</a> </button>
+
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Logo -->
+    <div class="logo">
+      <img src="../Cooking website images/logo.png" alt="My Cooking My Style">
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-column">
+      <h3>Quick Links</h3>
+      <ul>
+        <li>Home</li>
+        <li>About Us</li>
+        <li>Explore Classes</li>
+        <li>Pricing</li>
+        <li>Testimonials</li>
+        <li>Contact</li>
+      </ul>
+    </div>
+
+    <!-- Support -->
+    <div class="footer-column">
+      <h3>Support</h3>
+      <ul>
+        <li>FAQs</li>
+        <li>Help Center</li>
+        <li>Terms & Conditions</li>
+        <li>Privacy Policy</li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-column">
+      <h3>Get in Touch</h3>
+      <p>Chennai, Guindy</p>
+      <p>91+3894827403</p>
+      <p>Nazer003@gmail.com</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <span>Terms & Service</span>
+    <span>Privacy & Policy</span>
+  </div>
+</footer>
+
+<script>
+  function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("show");
+  }
+</script>
+
+</body>
+</html>

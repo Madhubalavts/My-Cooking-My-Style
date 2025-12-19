@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Cooking My Style</title>
+  <link rel="stylesheet" href="../CSS/index.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</head>
+<body>
+
+<header class="navbar">
+  <!-- Logo -->
+  <div class="logo">
+    <img src="../Cooking website images/logo.png" alt="Logo">
+  </div>
+
+  <!-- Menu -->
+  <nav class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="course.html">Courses</a>
+    <a href="blog.html">Blogs</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <!-- Right Icons -->
+  <div class="nav-actions">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <i class="fa-solid fa-user"></i>
+    <button class="signin-btn"><a href="signin.html"> Sign In</a></button>
+    <i class="fa-solid fa-bars menu-icon" onclick="toggleMenu()"></i>
+  </div>
+</header>
+
+<section class="blogs">
+  <h2>Blogs</h2>
+
+  <div class="blog-card blue">
+    <h3>Why Everyone Should Learn Cooking at Home</h3>
+    <p>
+      Discover how cooking at home not only saves money but also improves health
+      and brings families together. From basic knife skills to creating gourmet meals,
+      learning to cook is a life-changing skill anyone can master.
+    </p>
+  </div>
+
+  <div class="blog-card purple">
+    <h3>10 Easy Recipes Every Beginner Should Start With</h3>
+    <p>
+      If you're new to the kitchen, start with these simple yet delicious recipes.
+      From fluffy omelets to pasta dishes, these recipes will build your confidence
+      and help you fall in love with cooking.
+    </p>
+  </div>
+
+  <div class="blog-card orange">
+    <h3>The Health Benefits of Cooking Your Own Meals</h3>
+    <p>
+      Cooking at home means full control over ingredients, portions, and nutrition.
+      Learn how home-cooked meals can improve your lifestyle, boost immunity,
+      and even support weight management.
+    </p>
+  </div>
+
+  <div class="blog-card yellow">
+    <h3>Exploring World Cuisines from Your Kitchen</h3>
+    <p>
+      Travel the world through flavor! Our cooking classes bring Italian pastas,
+      Indian curries, Chinese stir-fries, and Mexican tacos straight to your plate—
+      all from the comfort of your home.
+    </p>
+  </div>
+
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Logo -->
+    <div class="logo">
+      <img src="../Cooking website images/logo.png" alt="My Cooking My Style">
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-column">
+      <h3>Quick Links</h3>
+      <ul>
+        <li>Home</li>
+        <li>About Us</li>
+        <li>Explore Classes</li>
+        <li>Pricing</li>
+        <li>Testimonials</li>
+        <li>Contact</li>
+      </ul>
+    </div>
+
+    <!-- Support -->
+    <div class="footer-column">
+      <h3>Support</h3>
+      <ul>
+        <li>FAQs</li>
+        <li>Help Center</li>
+        <li>Terms & Conditions</li>
+        <li>Privacy Policy</li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-column">
+      <h3>Get in Touch</h3>
+      <p>Chennai, Guindy</p>
+      <p>91+3894827403</p>
+      <p>Nazer003@gmail.com</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <span>Terms & Service</span>
+    <span>Privacy & Policy</span>
+  </div>
+</footer>
+
+<script>
+  function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("show");
+  }
+</script>
+
+</body>
+</html>

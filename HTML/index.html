@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Cooking My Style</title>
+  <link rel="stylesheet" href="../CSS/index.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</head>
+<body>
+
+<header class="navbar">
+  <!-- Logo -->
+  <div class="logo">
+    <img src="../Cooking website images/logo.png" alt="Logo">
+  </div>
+
+  <!-- Menu -->
+  <nav class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="course.html">Courses</a>
+    <a href="blog.html">Blogs</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <!-- Right Icons -->
+  <div class="nav-actions">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <i class="fa-solid fa-user"></i>
+    <button class="signin-btn"><a href="signin.html"> Sign In</a></button>
+    <i class="fa-solid fa-bars menu-icon" onclick="toggleMenu()"></i>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="overlay">
+    <div class="hero-content">
+
+      <!-- Left Content -->
+      <div class="hero-text">
+        <h1>The Best Food<br>For The Best<br>Moments</h1>
+        <p>
+          Join interactive online cooking classes and learn delicious recipes
+          from expert chefs in the comfort of your kitchen.
+        </p>
+
+        <div class="hero-buttons">
+          <span class="trial-text">Start Your Free Trial Today</span>
+          <button class="browse-btn">Browse Classes</button>
+        </div>
+      </div>
+
+      <!-- Right Search -->
+      <div class="hero-search">
+        <input type="text" placeholder="Search For">
+        <span class="search-icon">🔍</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="about-section">
+
+  <!-- Top Icons -->
+  <div class="stats">
+    <div class="stat">
+      <div class="icon"><img src="../Cooking website images/download (100).png"></div>
+      <p>Registered User</p>
+    </div>
+    <div class="stat">
+      <div class="icon"><img src="../Cooking website images/Mushroom Pasta Clipart Bundle_ Watercolor Food Art (Digital Download).png"></div>
+      <p>Food Recipes</p>
+    </div>
+    <div class="stat">
+      <div class="icon"><img src="../Cooking website images/🍲👩_🍳 Culinary Adventures Begin_ Master the Art with Cooking Classes in-1.png"></div>
+      <p>Year of experience</p>
+    </div>
+    <div class="stat">
+      <div class="icon"><img src="../Cooking website images/Bocuse d'Or Finale 2023.png"></div>
+      <p>Professional Chef</p>
+    </div>
+  </div>
+
+  <!-- Description -->
+  <div class="description">
+    <p>
+      At <span>My Cooking My Style</span>, we believe cooking should be fun,
+      easy, and accessible to everyone. Whether you’re a beginner or a
+      seasoned foodie, our online classes are designed to help you master
+      techniques, explore world cuisines, and create dishes you’ll be proud of.
+    </p>
+  </div>
+
+  <!-- Image Gallery -->
+  <div class="gallery">
+    <img src="../Cooking website images/food vlogger making cooking vlog fan followers success png.png" alt="vlogger">
+    <img src="../Cooking website images/Female and male chefs in iniforms us featuring female, adult, and people.png" alt="cooking">
+    <img src="../Cooking website images/Best Chicken Biryani Recipe_ Spice Up Your Meal.png" alt="biriyani">
+    <img src="../Cooking website images/Mother Daughter Bonding in the Kitchen_ Healthy Cooking Moments Together.png" alt="Mother & Daughter">
+  </div>
+
+</section>
+
+<section class="hero1">
+  <div class="overlay">
+    <div class="hero-content">
+
+      <!-- Left Content -->
+      <div class="hero-text">
+        <h1>You Will Find Happiness and Food Here</h1>
+    </div>
+  </div>
+</section>
+
+<section class="classes">
+
+  <div class="header">
+    <button class="view-btn">View All Classes</button>
+  </div>
+
+  <div class="card-grid">
+
+    <!-- Card 1 -->
+    <div class="card">
+      <div class="img-box">
+        <img src="../Cooking website images/Penne all’Arrabbiata — One Pot Pia.png">
+        <span class="heart">♡</span>
+      </div>
+      <div class="content">
+        <div class="title">
+          <h3>Italian Pasta Perfection</h3>
+          <span>$200</span>
+        </div>
+        <p>Fresh handmade pasta & sauces</p>
+
+        <div class="meta">
+          <span>👨‍🍳 Chef Alon</span>
+          <span>📍 Online Class</span>
+        </div>
+
+        <div class="footer1">
+          <span class="rating">4.5 ★★★★★</span>
+          <button class="arrow">➜</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card">
+      <div class="img-box">
+        <img src="../Cooking website images/download (99).png">
+        <span class="heart">♡</span>
+      </div>
+      <div class="content">
+        <div class="title">
+          <h3>Sushi Rolling Mastery</h3>
+          <span>$200</span>
+        </div>
+        <p>Learn authentic Japanese techniques</p>
+        <div class="meta">
+          <span>👨‍🍳 Chef Alon</span>
+          <span>📍 Online Class</span>
+        </div>
+        <div class="footer1">
+          <span class="rating">4.5 ★★★★★</span>
+          <button class="arrow">➜</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card">
+      <div class="img-box">
+        <img src="../Cooking website images/Authentic Tres Leches Cake Recipe (Three Milk Cake).png">
+        <span class="heart">♡</span>
+      </div>
+      <div class="content">
+        <div class="title">
+          <h3>Baking Basics</h3>
+          <span>$200</span>
+        </div>
+        <p>Cakes, pastries & desserts</p>
+        <div class="meta">
+          <span>👨‍🍳 Chef Alon</span>
+          <span>📍 Online Class</span>
+        </div>
+        <div class="footer1">
+          <span class="rating">4.5 ★★★★★</span>
+          <button class="arrow">➜</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="card">
+      <div class="img-box">
+        <img src="../Cooking website images/Home Cooking Recipes _ Healthy, Tasty, Budget Friendly _ Facebook.png">
+        <span class="heart">♡</span>
+      </div>
+      <div class="content">
+        <div class="title">
+          <h3>Healthy Meals Made Easy</h3>
+          <span>$200</span>
+        </div>
+        <p>Quick, balanced recipes</p>
+        <div class="meta">
+          <span>👨‍🍳 Chef Alon</span>
+          <span>📍 Online Class</span>
+        </div>
+        <div class="footer1">
+          <span class="rating">4.5 ★★★★★</span>
+          <button class="arrow">➜</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="card">
+      <div class="img-box">
+        <img src="../Cooking website images/Chicken Vindaloo Recipe.png">
+        <span class="heart">♡</span>
+      </div>
+      <div class="content">
+        <div class="title">
+          <h3>Indian Spices & Curries</h3>
+          <span>$200</span>
+        </div>
+        <p>Unlock aromatic flavors</p>
+        <div class="meta">
+          <span>👨‍🍳 Chef Alon</span>
+          <span>📍 Online Class</span>
+        </div>
+        <div class="footer1">
+          <span class="rating">4.5 ★★★★★</span>
+          <button class="arrow">➜</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="card">
+      <div class="img-box">
+        <img src="../Cooking website images/Mediterranean Fig and Walnut Yogurt Parfait.png">
+        <span class="heart">♡</span>
+      </div>
+      <div class="content">
+        <div class="title">
+          <h3>Mediterranean Delights</h3>
+          <span>$200</span>
+        </div>
+        <p>Fresh, vibrant dishes</p>
+        <div class="meta">
+          <span>👨‍🍳 Chef Alon</span>
+          <span>📍 Online Class</span>
+        </div>
+        <div class="footer1">
+          <span class="rating">4.5 ★★★★★</span>
+          <button class="arrow">➜</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="herohome">
+  <div class="overlayhome">
+
+    <div class="hero-texthome">
+      <h1>
+        <span class="bluehome">Get Your Classes</span>
+        <span class="red">Right Now</span>
+      </h1>
+      <button class="course-btn1">All Courses</button>
+    </div>
+
+    <div class="feature-box">
+      <div class="feature">
+        <img src="../Cooking website images/c8042242892704495487d685d7f26ee07581a361.jpg" alt="">
+        <p>Find Your Courses</p>
+      </div>
+
+      <div class="feature">
+        <img src="../Cooking website images/Online Books, Digital Library by robuart on @creativemarket.png" alt="">
+        <p>Learn Online</p>
+      </div>
+
+      <div class="feature">
+        <img src="../Cooking website images/Design De Estilo Cartoon De Fatia De Pizza PNG , Padaria, Fresco, Pizza Plana PNG Imagem para download gratuito.png" alt="">
+        <p>Make Your food</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="slider-section">
+
+  <button class="nav-btn left" onclick="scrollLeft()">❮</button>
+
+  <div class="card-container" id="slider">
+
+    <!-- Card 1 -->
+    <div class="card">
+      <img src="../Cooking website images/L'Ambiance en salle et en cuisine _ Votre ingrédient secret pour la satisfaction client - Mon équipe CHR.png">
+      <h3>Choose Your Class</h3>
+      <p>Select from a wide range of cuisines and skills.</p>
+      <div class="stars">★★★★★</div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card">
+      <img src="../Cooking website images/How To Be a Better Cook, 21 Tips _ Leiths Online Cookery School.png">
+      <h3>Join Live or Watch Anytime</h3>
+      <p>Learn in real-time or access recordings later.</p>
+      <div class="stars">★★★★★</div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card">
+      <img src="../Cooking website images/Baking Fresh Bread (1).png">
+      <h3>Cooking Along & Practice</h3>
+      <p>Follow steps-by-step with chef instructions.</p>
+      <div class="stars">★★★★★</div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="card">
+      <img src="../Cooking website images/Joyful Baking Session.png">
+      <h3>Share & Enjoy</h3>
+      <p>Impress family and friends with your creations.</p>
+      <div class="stars">★★★★★</div>
+    </div>
+
+  </div>
+
+  <button class="nav-btn right" onclick="scrollRight()">❯</button>
+
+</section>
+
+<section class="herohome1">
+  <div class="overlayhome1">
+
+    <div class="feature-box">
+      <div class="feature">
+        <img src="../Cooking website images/3dd5d833-50c5-4eb8-a26d-b7132e53abb2.png" alt="">
+        <h3>Starter Pack</h3>
+        <p>Free trial, 2 Classes included</p>
+      </div>
+
+      <div class="feature">
+        <img src="../Cooking website images/Redirect Notice.png" alt="">
+        <h3>Monthly Plan</h3>
+        <p>Unlimited classes, $29/month</p>
+      </div>
+
+      <div class="feature">
+        <img src="../Cooking website images/They Don’t Want You to Know 👀 25 Online Goldmines That Made People Rich Link in Bio.png" alt="">
+        <h3>Annual Plan</h3>
+        <p>Save 20%, $279/year</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="testimonial-section">
+
+  <div class="testimonial-box">
+    <div class="testimonial-text">
+      <p>
+        "The classes are easy to follow, and I’ve learned so many recipes I never
+        thought I could cook at home!" – <strong>Sarah L.</strong>
+      </p>
+
+      <p>
+        "I love how interactive it is. The chef answered my questions live,
+        and I nailed my first sushi roll!" – <strong>Arjun K.</strong>
+      </p>
+    </div>
+
+    <div class="testimonial-users">
+      <img src="../Cooking website images/Photo by H Liu.png">
+      <img src="../Cooking website images/Photo by Lesly Juarez.png">
+      <img src="../Cooking website images/Photo by Patrick T'Kindt.png">
+    </div>
+  </div>
+
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Logo -->
+    <div class="logo">
+      <img src="../Cooking website images/logo.png" alt="My Cooking My Style">
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-column">
+      <h3>Quick Links</h3>
+      <ul>
+        <li>Home</li>
+        <li>About Us</li>
+        <li>Explore Classes</li>
+        <li>Pricing</li>
+        <li>Testimonials</li>
+        <li>Contact</li>
+      </ul>
+    </div>
+
+    <!-- Support -->
+    <div class="footer-column">
+      <h3>Support</h3>
+      <ul>
+        <li>FAQs</li>
+        <li>Help Center</li>
+        <li>Terms & Conditions</li>
+        <li>Privacy Policy</li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-column">
+      <h3>Get in Touch</h3>
+      <p>Chennai, Guindy</p>
+      <p>91+3894827403</p>
+      <p>Nazer003@gmail.com</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <span>Terms & Service</span>
+    <span>Privacy & Policy</span>
+  </div>
+</footer>
+
+<script>
+  function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("show");
+  }
+</script>
+
+<script>
+  const slider = document.getElementById("slider");
+
+function scrollLeft(){
+  slider.scrollBy({
+    left: -350,
+    behavior: "smooth"
+  });
+}
+
+function scrollRight(){
+  slider.scrollBy({
+    left: 350,
+    behavior: "smooth"
+  });
+}
+
+</script>
+
+</body>
+</html>
